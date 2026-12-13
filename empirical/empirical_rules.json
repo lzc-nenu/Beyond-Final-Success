@@ -1,0 +1,713 @@
+{
+  "schema_version": 2,
+  "source_commit": "7f4852879d4dec31291b2d7b131c41b14b2e97de",
+  "release_build_equivalence_verified": false,
+  "operational_notes": [
+    "默认停止为本次论证施测内的明确 giveUp，而非永久放弃。",
+    "日志版本分别编码；源码节点和实际序列一致不等同于发布包校验。",
+    "多目标中不能唯一归属的提交使本次施测不进入原模型，保留审计。"
+  ],
+  "jobs": {
+    "arctic-disappearing-act": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-disappearing-act/script.leaf",
+      "source_sha256": "cceadc208858bebbfa295b414b09ce46d8cd9cb01443bbfba14a3eb3bdbc3587",
+      "node_prefix": "job.arctic-disappearing-act",
+      "stages": {
+        "evidence": {
+          "targets": [
+            "W_WhaleFall.Model.WhaleFallVisual"
+          ],
+          "accepted_evidence": {
+            "W_WhaleFall.Model.WhaleFallVisual": "W_WhaleFall.Model.WhaleFallVisual"
+          },
+          "target_by_suffix": {},
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.arctic-disappearing-act.argue.unrelated": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.arctic-disappearing-act.argue.complete": [
+              "W_WhaleFall.Model.WhaleFallVisual"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.arctic-disappearing-act.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [],
+      "default_stage": "evidence",
+      "evidence_lines": [
+        87,
+        88,
+        97,
+        98,
+        107
+      ]
+    },
+    "arctic-salmon-monitoring": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-monitoring/script.leaf",
+      "source_sha256": "8211fa3be707da0f59105ac45cdccc78550704a6a9cb385562ba8660405eee9f",
+      "node_prefix": "job.arctic-salmon-monitoring",
+      "stages": {
+        "evidence": {
+          "targets": [
+            "Z_OpenOcean.Population.ChinookSalmon"
+          ],
+          "accepted_evidence": {
+            "Z_OpenOcean.Population.ChinookSalmon": "Z_OpenOcean.Population.ChinookSalmon"
+          },
+          "target_by_suffix": {},
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.arctic-salmon-monitoring.argue.incorrectFacts": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.arctic-salmon-monitoring.argue.correctFacts": [
+              "Z_OpenOcean.Population.ChinookSalmon"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.arctic-salmon-monitoring.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [
+        "job.arctic-salmon-monitoring.argue.incorrectFacts"
+      ],
+      "default_stage": "evidence",
+      "evidence_lines": [
+        60,
+        61,
+        68,
+        69,
+        95,
+        96,
+        99
+      ]
+    },
+    "arctic-stationary-survival": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-stationary-survival/script.leaf",
+      "source_sha256": "d15d467c74b786e6d3f59963ef0d6b14a6fb9396fdf14ae75c036115223d9920",
+      "node_prefix": "job.arctic-stationary-survival",
+      "stages": {
+        "evidence": {
+          "targets": [
+            "X_UnderTheIce.Model.StationaryViz"
+          ],
+          "accepted_evidence": {
+            "X_UnderTheIce.Model.StationaryViz": "X_UnderTheIce.Model.StationaryViz"
+          },
+          "target_by_suffix": {},
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.arctic-stationary-survival.argue.unrelated": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.arctic-stationary-survival.argue.complete": [
+              "X_UnderTheIce.Model.StationaryViz"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.arctic-stationary-survival.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [],
+      "default_stage": "evidence",
+      "evidence_lines": [
+        66,
+        67,
+        73,
+        74,
+        84,
+        86
+      ]
+    },
+    "coral-casting-shade": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-casting-shade/script.leaf",
+      "source_sha256": "c2ef9b963602324af664512865e037800b78ed4eee03132324d8f32878c7b445",
+      "node_prefix": "job.coral-casting-shade",
+      "stages": {
+        "evidence": {
+          "targets": [
+            "SargassumCoveredReef.Model.LightPrediction"
+          ],
+          "accepted_evidence": {
+            "SargassumCoveredReef.Model.LightPrediction": "SargassumCoveredReef.Model.LightPrediction"
+          },
+          "target_by_suffix": {},
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.coral-casting-shade.argue.wrongModelSupplied": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.coral-casting-shade.argue.correctModelSupplied": [
+              "SargassumCoveredReef.Model.LightPrediction"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.coral-casting-shade.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [],
+      "default_stage": "evidence",
+      "evidence_lines": [
+        476,
+        477,
+        481,
+        482,
+        503
+      ]
+    },
+    "coral-eat-seaweed": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-eat-seaweed/script.leaf",
+      "source_sha256": "543597e54abd09ddb471847d7e4df80d58117ae05f02078e99e75b7551c2409f",
+      "node_prefix": "job.coral-eat-seaweed",
+      "stages": {
+        "evidence": {
+          "targets": [
+            "Urchin.Eats.Sargassum.Stressed"
+          ],
+          "accepted_evidence": {
+            "Urchin.Eats.Sargassum.Stressed": "Urchin.Eats.Sargassum.Stressed",
+            "Urchin.Eats.Sargassum": "Urchin.Eats.Sargassum.Stressed"
+          },
+          "target_by_suffix": {},
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.coral-eat-seaweed.argue.unrelated": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.coral-eat-seaweed.argue.urchin": [
+              "Urchin.Eats.Sargassum.Stressed"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.coral-eat-seaweed.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [],
+      "default_stage": "evidence",
+      "evidence_lines": [
+        131,
+        132,
+        136,
+        137,
+        140
+      ]
+    },
+    "coral-fishy-bizz": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-fishy-bizz/script.leaf",
+      "source_sha256": "ae972207c8c6d348c20df8c6402f39b31f2e0800fcc3297c623334b8b064a425",
+      "node_prefix": "job.coral-fishy-bizz",
+      "stages": {
+        "evidence": {
+          "targets": [
+            "ReefEdge.Model.GrouperFishingRate"
+          ],
+          "accepted_evidence": {
+            "ReefEdge.Model.GrouperFishingRate": "ReefEdge.Model.GrouperFishingRate"
+          },
+          "target_by_suffix": {},
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.coral-fishy-bizz.argue.incorrectFacts": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.coral-fishy-bizz.argue.correctFacts": [
+              "ReefEdge.Model.GrouperFishingRate"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.coral-fishy-bizz.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [],
+      "default_stage": "evidence",
+      "evidence_lines": [
+        280,
+        281,
+        286,
+        287,
+        310
+      ]
+    },
+    "coral-ocean-plastics": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-ocean-plastics/script.leaf",
+      "source_sha256": "5a0921ec691da7659e92018ac843c5516937ad24047eeee1882bdcb3f1af294a",
+      "node_prefix": "job.coral-ocean-plastic",
+      "stages": {
+        "evidence": {
+          "targets": [
+            "LoggerheadTurtle.Eats.PlasticBag"
+          ],
+          "accepted_evidence": {
+            "LoggerheadTurtle.Eats.PlasticBag": "LoggerheadTurtle.Eats.PlasticBag"
+          },
+          "target_by_suffix": {},
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.coral-ocean-plastic.argue.unrelated": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.coral-ocean-plastic.argue.done2": [
+              "LoggerheadTurtle.Eats.PlasticBag"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.coral-ocean-plastic.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [],
+      "default_stage": "evidence",
+      "evidence_lines": [
+        106,
+        107,
+        122,
+        123,
+        146
+      ]
+    },
+    "coral-turtle-population": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-population/script.leaf",
+      "source_sha256": "5dad802512d231130bb03ea575dd572a3b6285e498649f7467e3914add73a5d2",
+      "node_prefix": "job.coral-turtle-population",
+      "stages": {
+        "evidence": {
+          "targets": [
+            "ReefEdge.Population.LoggerheadTurtle"
+          ],
+          "accepted_evidence": {
+            "ReefEdge.Population.LoggerheadTurtle": "ReefEdge.Population.LoggerheadTurtle"
+          },
+          "target_by_suffix": {},
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.coral-turtle-population.argue.incorrectPopulation": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.coral-turtle-population.argue.correctPopulation": [
+              "ReefEdge.Population.LoggerheadTurtle"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.coral-turtle-population.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [],
+      "default_stage": "evidence",
+      "evidence_lines": [
+        141,
+        142,
+        151,
+        152,
+        165
+      ]
+    },
+    "coral-turtle-stability": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-stability/script.leaf",
+      "source_sha256": "50693644a4e40b086323c79482cbe0ab49fa67359e25f735e25b2ba7d96881c8",
+      "node_prefix": "job.coral-turtle-stability",
+      "stages": {
+        "evidence": {
+          "targets": [
+            "ReefEdge.Model.TurtleVisual"
+          ],
+          "accepted_evidence": {
+            "ReefEdge.Model.TurtleVisual": "ReefEdge.Model.TurtleVisual"
+          },
+          "target_by_suffix": {},
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.coral-turtle-stability.argue.unrelated": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.coral-turtle-stability.argue.turtleModel": [
+              "ReefEdge.Model.TurtleVisual"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.coral-turtle-stability.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [],
+      "default_stage": "evidence",
+      "evidence_lines": [
+        239,
+        240,
+        256,
+        257,
+        267
+      ]
+    },
+    "kelp-bull-kelp-forest": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-bull-kelp-forest/script.leaf",
+      "source_sha256": "96bc81af96c697ec3383b9b806a6d7fd9c0ae861a887d046d8dc2203ee1cd3ad",
+      "node_prefix": "job.kelp-bull-kelp-forest",
+      "stages": {
+        "evidence": {
+          "targets": [
+            "Urchin.Eats.BullKelp"
+          ],
+          "accepted_evidence": {
+            "Urchin.Eats.BullKelp": "Urchin.Eats.BullKelp"
+          },
+          "target_by_suffix": {},
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.kelp-bull-kelp-forest.argue.unrelated": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.kelp-bull-kelp-forest.argue.done": [
+              "Urchin.Eats.BullKelp"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.kelp-bull-kelp-forest.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [],
+      "default_stage": "evidence",
+      "evidence_lines": [
+        160,
+        161,
+        176,
+        177,
+        183,
+        187
+      ]
+    },
+    "kelp-energy": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-energy/script.leaf",
+      "source_sha256": "f622942d322be62a199b75b430bb941759744bbf8bee5e20c72bf01aadaeeae2",
+      "node_prefix": "job.kelp-energy",
+      "stages": {
+        "evidence": {
+          "targets": [
+            "WarmKelpForest.Model.Conceptual"
+          ],
+          "accepted_evidence": {
+            "WarmKelpForest.Model.Conceptual": "WarmKelpForest.Model.Conceptual"
+          },
+          "target_by_suffix": {},
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.kelp-energy.argue.unrelated": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.kelp-energy.argue.energyModel": [
+              "WarmKelpForest.Model.Conceptual"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.kelp-energy.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [],
+      "default_stage": "evidence",
+      "evidence_lines": [
+        177,
+        178,
+        185,
+        186,
+        210
+      ]
+    },
+    "kelp-urchin-barren-predict": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-predict/script.leaf",
+      "source_sha256": "4ba41a3b997cd80310967958f2f309523279da64a63da82fc0bd02969183aae5",
+      "node_prefix": "job.kelp-urchin-barren-predict",
+      "stages": {
+        "evidence": {
+          "targets": [
+            "UrchinBarren.Model.Prediction"
+          ],
+          "accepted_evidence": {
+            "UrchinBarren.Model.Prediction": "UrchinBarren.Model.Prediction"
+          },
+          "target_by_suffix": {},
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.kelp-urchin-barren-predict.argue.unrelated": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.kelp-urchin-barren-predict.argue.done": [
+              "UrchinBarren.Model.Prediction"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.kelp-urchin-barren-predict.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [],
+      "default_stage": "evidence",
+      "evidence_lines": [
+        277,
+        278,
+        297,
+        298,
+        315
+      ]
+    },
+    "kelp-urchin-barren-viz": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-viz/script.leaf",
+      "source_sha256": "0c0f2217b80d3307edf56264e39f494291a94dba434c788d28ec76f5b83817d4",
+      "node_prefix": "job.kelp-urchin-barren",
+      "stages": {
+        "evidence": {
+          "targets": [
+            "UrchinBarren.Model.Visual"
+          ],
+          "accepted_evidence": {
+            "UrchinBarren.Model.Visual": "UrchinBarren.Model.Visual"
+          },
+          "target_by_suffix": {},
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.kelp-urchin-barren.argue.unrelated": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.kelp-urchin-barren.argue.done": [
+              "UrchinBarren.Model.Visual"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.kelp-urchin-barren.argue.giveUp"
+      ],
+      "forced_exit_nodes": [
+        "job.kelp-urchin-barren.argue.barrenModel"
+      ],
+      "restart_nodes": [],
+      "default_stage": "evidence",
+      "evidence_lines": [
+        242,
+        243,
+        260,
+        261,
+        282
+      ]
+    },
+    "kelp-welcome": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-welcome/script.leaf",
+      "source_sha256": "44cd27d5b67ea4c71c4526b495258bb7de3594944d8d95e46f86469762e2a79c",
+      "node_prefix": "job.kelp-welcome",
+      "stages": {
+        "food_web": {
+          "targets": [
+            "SeaOtter.Eats.Urchin",
+            "Urchin.Eats.GiantKelp"
+          ],
+          "accepted_evidence": {
+            "SeaOtter.Eats.Urchin": "SeaOtter.Eats.Urchin",
+            "Urchin.Eats.GiantKelp": "Urchin.Eats.GiantKelp"
+          },
+          "target_by_suffix": {},
+          "target_by_prefix": {
+            "SeaOtter.Eats.": "SeaOtter.Eats.Urchin",
+            "Urchin.Eats.": "Urchin.Eats.GiantKelp"
+          },
+          "feedback_nodes": {
+            "job.kelp-welcome.argue.unrelated": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.kelp-welcome.argue.otter": [
+              "SeaOtter.Eats.Urchin"
+            ],
+            "job.kelp-welcome.argue.urchin": [
+              "Urchin.Eats.GiantKelp"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.kelp-welcome.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [],
+      "default_stage": "food_web",
+      "evidence_lines": [
+        357,
+        358,
+        359,
+        392,
+        393,
+        394,
+        420
+      ]
+    },
+    "arctic-seal-habitats": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-seal-habitats/script.leaf",
+      "source_sha256": "3c4d2fdac9aee8fe4ef2a324bf0ccdfbefefb9a0a3c12abda9be225f7e72febc",
+      "node_prefix": "job.arctic-seal-habbits",
+      "stages": {
+        "habitat": {
+          "targets": [
+            "Y_IceCrevice.Light",
+            "Y_IceCrevice.PH",
+            "Y_IceCrevice.Temperature"
+          ],
+          "accepted_evidence": {
+            "Y_IceCrevice.Light": "Y_IceCrevice.Light",
+            "Y_IceCrevice.PH": "Y_IceCrevice.PH",
+            "Y_IceCrevice.Temperature": "Y_IceCrevice.Temperature"
+          },
+          "target_by_suffix": {
+            ".Light": "Y_IceCrevice.Light",
+            ".PH": "Y_IceCrevice.PH",
+            ".Temperature": "Y_IceCrevice.Temperature"
+          },
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.arctic-seal-habbits.argue.unrelatedSite": "reject_incorrect"
+          },
+          "success_nodes": {}
+        },
+        "species": {
+          "targets": [
+            "Y_IceCrevice.Population.GlacialAmphipod",
+            "Y_IceCrevice.Population.ArcticCopepod",
+            "Y_IceCrevice.Population.IceAlgae",
+            "Y_IceCrevice.Population.Clione"
+          ],
+          "accepted_evidence": {
+            "Y_IceCrevice.Population.GlacialAmphipod": "Y_IceCrevice.Population.GlacialAmphipod",
+            "Y_IceCrevice.Population.ArcticCopepod": "Y_IceCrevice.Population.ArcticCopepod",
+            "Y_IceCrevice.Population.IceAlgae": "Y_IceCrevice.Population.IceAlgae",
+            "Y_IceCrevice.Population.Clione": "Y_IceCrevice.Population.Clione"
+          },
+          "target_by_suffix": {
+            ".Population.GlacialAmphipod": "Y_IceCrevice.Population.GlacialAmphipod",
+            ".Population.ArcticCopepod": "Y_IceCrevice.Population.ArcticCopepod",
+            ".Population.IceAlgae": "Y_IceCrevice.Population.IceAlgae",
+            ".Population.Clione": "Y_IceCrevice.Population.Clione"
+          },
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.arctic-seal-habbits.argue.unrelatedSpecies": "reject_incorrect"
+          },
+          "success_nodes": {}
+        }
+      },
+      "stage_nodes": {
+        "job.arctic-seal-habbits.argue.showClaimSite": "habitat",
+        "job.arctic-seal-habbits.argue.unrelatedSite": "habitat",
+        "job.arctic-seal-habbits.argue.beforeSpeciesClaim": "species",
+        "job.arctic-seal-habbits.argue.showClaimSpecies": "species",
+        "job.arctic-seal-habbits.argue.unrelatedSpecies": "species"
+      },
+      "giveup_nodes": [
+        "job.arctic-seal-habbits.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [],
+      "default_stage": "",
+      "evidence_lines": [
+        146,
+        147,
+        148,
+        149,
+        161,
+        162,
+        180,
+        181,
+        182,
+        183,
+        184,
+        192,
+        193,
+        204
+      ]
+    },
+    "arctic-missing-whale": {
+      "source_url": "https://github.com/fielddaylab/wake/blob/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-missing-whale/script.leaf",
+      "source_sha256": "410fe52942a2789a5e9bca9a57b6634df801ca41ca811fd600bae3478e1e0d41",
+      "node_prefix": "job.arctic-missing-whale",
+      "stages": {
+        "whale_evidence": {
+          "targets": [
+            "W_WhaleFall.Population.Detritus",
+            "W_WhaleFall.Population.WhaleTracker"
+          ],
+          "accepted_evidence": {
+            "W_WhaleFall.Population.Detritus": "W_WhaleFall.Population.Detritus",
+            "W_WhaleFall.Population.WhaleTracker": "W_WhaleFall.Population.WhaleTracker"
+          },
+          "target_by_suffix": {
+            ".Population.Detritus": "W_WhaleFall.Population.Detritus",
+            ".Population.WhaleTracker": "W_WhaleFall.Population.WhaleTracker"
+          },
+          "target_by_prefix": {},
+          "feedback_nodes": {
+            "job.arctic-missing-whale.argue.unrelated": "reject_incorrect"
+          },
+          "success_nodes": {
+            "job.arctic-missing-whale.argue.detritus": [
+              "W_WhaleFall.Population.Detritus"
+            ],
+            "job.arctic-missing-whale.argue.whaleTracker": [
+              "W_WhaleFall.Population.WhaleTracker"
+            ]
+          }
+        }
+      },
+      "stage_nodes": {},
+      "giveup_nodes": [
+        "job.arctic-missing-whale.argue.giveUp"
+      ],
+      "forced_exit_nodes": [],
+      "restart_nodes": [],
+      "default_stage": "whale_evidence",
+      "evidence_lines": [
+        159,
+        160,
+        161,
+        174,
+        175,
+        176,
+        205
+      ]
+    }
+  },
+  "allowed_app_versions": [
+    "110",
+    "120"
+  ]
+}
